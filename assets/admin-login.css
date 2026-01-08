@@ -1,0 +1,24 @@
+body{
+    font-family: Arial;
+    background: #222;
+}
+form{
+    width: 300px;
+    margin: 120px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+h2{
+    text-align: center;
+}
+input,button{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+button{
+    background: red;
+    color: white;
+    border: none;
+}

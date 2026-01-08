@@ -1,0 +1,14 @@
+body{
+    font-family: Arial;
+    background: #fafafa;
+}
+h2{
+    text-align: center;
+}
+p{
+    background: #fff;
+    margin: 10px auto;
+    width: 80%;
+    padding: 10px;
+    border-left: 5px solid #007bff;
+}
